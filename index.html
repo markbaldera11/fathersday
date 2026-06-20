@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Father's Day</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: #f8fafc;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        /* Elegant Gradient Background */
+        .hero-bg {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            position: relative;
+        }
+        
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image: radial-gradient(circle at 20% 30%, rgba(217, 160, 91, 0.1) 0%, transparent 50%),
+                              radial-gradient(circle at 80% 70%, rgba(217, 160, 91, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        /* Animations */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+        }
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+
+        /* Card Hover */
+        .message-card {
+            transition: all 0.4s ease;
+        }
+        .message-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            border-color: #d9a05b;
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-amber-200 selection:text-slate-900">
+
+    <!-- Hero Section -->
+    <header class="hero-bg min-h-screen flex flex-col items-center justify-center text-center px-6 relative overflow-hidden">
+        <div class="absolute top-10 w-full flex justify-center fade-up">
+            <div class="w-24 h-24 rounded-full overflow-hidden border-4 border-amber-500/50 shadow-[0_0_20px_rgba(217,160,91,0.3)]">
+                <!-- Replace the src below with your Google Drive direct image link -->
+                <!-- Note: Google Drive links usually need to be formatted as 'https://drive.google.com/uc?export=view&id=YOUR_FILE_ID' to work as an image src -->
+                <img src="https://placehold.co/400x400/1e293b/d9a05b?text=Dad" alt="Father's Day Profile" class="w-full h-full object-cover" />
+            </div>
+        </div>
+        
+        <div class="z-10 max-w-4xl mx-auto mt-16">
+            </h1>
+            <p class="text-slate-300 text-lg md:text-xl font-light max-w-2xl mx-auto mb-12 fade-up delay-300">
+                Honoring the men who have shaped our lives with their strength, wisdom, and endless patience.
+            </p>
+            
+            <button onclick="scrollToMessages()" class="fade-up delay-300 group inline-flex items-center gap-2 px-8 py-4 bg-transparent border border-amber-500 text-amber-500 hover:bg-amber-500 hover:text-slate-900 rounded-full transition-all duration-300 font-medium tracking-wide">
+                Read the Messages
+                <i data-lucide="chevron-down" class="w-4 h-4 group-hover:translate-y-1 transition-transform"></i>
+            </button>
+        </div>
+        
+        <!-- Decorative subtle elements -->
+        <div class="absolute bottom-0 w-full h-32 bg-gradient-to-t from-[#f8fafc] to-transparent"></div>
+    </header>
+
+    <!-- Messages Section -->
+    <main id="messages" class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+        <div class="text-center mb-16 fade-up">
+            <h2 class="text-3xl md:text-4xl font-serif text-slate-900 mb-4">Words of Appreciation</h2>
+            <div class="w-24 h-1 bg-amber-500 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16">
+            
+            <!-- Message for Dad -->
+            <article class="message-card fade-up bg-white p-10 md:p-12 rounded-2xl shadow-lg border border-slate-100 relative overflow-hidden group">
+                <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-amber-400 to-amber-600"></div>
+                <div class="mb-8">
+                    <i data-lucide="quote" class="text-amber-200 w-12 h-12 mb-4"></i>
+                    <h3 class="text-2xl font-serif text-slate-800 mb-2">To Beloved Father,</h3>
+                    <p class="text-amber-600 text-sm tracking-widest uppercase">First Hero</p>
+                </div>
+                <div class="space-y-4 text-slate-600 leading-relaxed font-light text-lg">
+                    <p>
+                        Thank you for every sacrifice you've made, every lesson you've taught, and every time you caught me when I fell. Your unwavering support has been the foundation of my life.
+                    </p>
+                    <p>
+                        I may outgrow your lap, but I will never outgrow a place in your heart. Today, I celebrate not just the father you are, but the incredible man you've always been.
+                    </p>
+                    <p class="font-serif italic text-xl text-slate-800 pt-6">
+                        Happy Father's Day.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Message for Someone's Father / Father Figure -->
+            <article class="message-card fade-up delay-200 bg-white p-10 md:p-12 rounded-2xl shadow-lg border border-slate-100 relative overflow-hidden group">
+                <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-slate-400 to-slate-600 group-hover:from-amber-400 group-hover:to-amber-600 transition-colors duration-500"></div>
+                <div class="mb-8">
+                    <i data-lucide="quote" class="text-slate-200 group-hover:text-amber-200 transition-colors duration-500 w-12 h-12 mb-4"></i>
+                    <h3 class="text-2xl font-serif text-slate-800 mb-2">To a Wonderful Father,</h3>
+                    <p class="text-slate-500 group-hover:text-amber-600 transition-colors duration-500 text-sm tracking-widest uppercase">An Inspiring Figure</p>
+                </div>
+                <div class="space-y-4 text-slate-600 leading-relaxed font-light text-lg">
+                    <p>
+                        A true father's impact extends far beyond his own family. Your kindness, your quiet strength, and your steady guidance inspire everyone lucky enough to know you.
+                    </p>
+                    <p>
+                        Thank you for showing up, for caring deeply, and for being such a phenomenal role model. The world is a better place because of the warmth and wisdom you share.
+                    </p>
+                    <p class="font-serif italic text-xl text-slate-800 pt-6">
+                        Wishing you a truly joyous Father's Day.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 text-center mt-12">
+        <div class="max-w-4xl mx-auto px-6">
+            <i data-lucide="heart" class="w-6 h-6 mx-auto mb-4 text-amber-500 fill-amber-500/20"></i>
+            <p class="font-serif italic text-lg mb-2">"A father is neither an anchor to hold us back, nor a sail to take us there, but a guiding light whose love shows us the way."</p>
+            <div class="mt-8 pt-8 border-t border-slate-800 flex flex-col items-center gap-2">
+                <span class="text-sm text-slate-500 uppercase tracking-widest">Sent with love by:</span>
+                <span class="text-amber-400 font-serif text-xl">GWENDALE DE ASIS</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Smooth scroll to messages
+        function scrollToMessages() {
+            document.getElementById('messages').scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+
+        // Intersection Observer for scroll animations
+        document.addEventListener("DOMContentLoaded", () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target); // Stop observing once animated
+                    }
+                });
+            }, observerOptions);
+
+            const fadeElements = document.querySelectorAll('.fade-up');
+            fadeElements.forEach(el => observer.observe(el));
+            
+            // Trigger immediately for elements already in viewport on load
+            setTimeout(() => {
+                fadeElements.forEach(el => {
+                    const rect = el.getBoundingClientRect();
+                    if (rect.top < window.innerHeight) {
+                        el.classList.add('visible');
+                    }
+                });
+            }, 100);
+        });
+    </script>
+</body>
+</html>
